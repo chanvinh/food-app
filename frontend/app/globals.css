@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-spin-slow: spin 18s linear infinite;
+}
+
+/* custom utility so variants like group-hover:paused work */
+@utility paused {
+  animation-play-state: paused;
+}

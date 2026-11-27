@@ -1,0 +1,13 @@
+Ảnh lấy từ Wikimedia Commons (giấy phép Creative Commons, cần ghi nguồn khi dùng công khai):
+- pho.jpg      https://commons.wikimedia.org/wiki/File:Phở_bò,_Cầu_Giấy,_Hà_Nội.jpg
+- bun-cha.jpg  https://commons.wikimedia.org/wiki/File:Bún_chả_Vietnamese_food.jpg
+- banh-mi.jpg  https://commons.wikimedia.org/wiki/File:Bánh_mì_thịt_nướng.png
+- goi-cuon.jpg https://commons.wikimedia.org/wiki/File:Homemade_spring_rolls_(7010969349).jpg
+- com-tam.jpg  https://commons.wikimedia.org/wiki/File:Cơm_Tấm,_Da_Nang,_Vietnam.jpg
+- banh-xeo.jpg https://commons.wikimedia.org/wiki/File:Banh_Xeo_with_fish_sauce_and_vegetables.jpg
+- bun-bo-hue.jpg https://commons.wikimedia.org/wiki/File:Bún_bò_Huế_-_Chợ_Đông_Ba_(2024)_-_img_02.jpg
+- cha-gio.jpg    https://commons.wikimedia.org/wiki/File:Cha_gio.jpg
+- banh-cuon.jpg  https://commons.wikimedia.org/wiki/File:Bánh_cuốn_Thanh_Trì.jpg
+- mi-quang.jpg   https://commons.wikimedia.org/wiki/File:Mì_Quảng,_Da_Nang,_Vietnam.jpg
+- cao-lau.jpg    https://commons.wikimedia.org/wiki/File:Cao_lầu_Hội_An_(2024).jpg
+- bun-rieu.jpg   https://commons.wikimedia.org/wiki/File:Bún_riêu_đặc_biệt.jpg
